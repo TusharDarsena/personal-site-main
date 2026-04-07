@@ -15,7 +15,7 @@ const work: Position[] = [
   {
     name: 'Land Registry — Stellar Blockchain',
     position: 'Solo Developer',
-    url: 'https://github.com/TusharDarsena/BlockchainBased-Land-and-Property-Record-Management-System',
+    url: 'https://github.com/TusharDarsena/Blockchain-Based-Land-and-Property-Record-Management-System',
     startDate: '2024-01-01',
     summary:
       'Decentralized property management system on the Stellar blockchain ensuring tamper-proof, transparent, and automated property transactions.',
