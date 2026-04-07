@@ -15,112 +15,77 @@ const skills: Skill[] = [
   // Languages
   {
     title: 'Python',
-    competency: 5,
-    category: ['Languages', 'ML Engineering'],
+    competency: 3,
+    category: ['Languages'],
   },
   {
-    title: 'TypeScript',
-    competency: 5,
+    title: 'JavaScript',
+    competency: 3,
     category: ['Languages', 'Web Development'],
   },
   {
-    title: 'SQL',
-    competency: 4,
-    category: ['Languages', 'Databases'],
+    title: 'Rust',
+    competency: 3,
+    category: ['Languages', 'Blockchain'],
   },
-  // AI & LLM
+  // Blockchain
   {
-    title: 'AI Agents',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'LLM Evaluation',
-    competency: 5,
-    category: ['ML Engineering'],
+    title: 'Soroban Smart Contracts',
+    competency: 3,
+    category: ['Blockchain'],
   },
   {
-    title: 'AI Red-teaming',
-    competency: 5,
-    category: ['ML Engineering'],
+    title: 'Stellar SDK',
+    competency: 3,
+    category: ['Blockchain'],
   },
   {
-    title: 'LLM APIs',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'RAG',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Prompt Engineering',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Vector Databases',
-    competency: 4,
-    category: ['ML Engineering', 'Databases'],
-  },
-  {
-    title: 'PyTorch',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Pandas',
-    competency: 5,
-    category: ['ML Engineering', 'Data Engineering'],
+    title: 'Stellar CLI',
+    competency: 3,
+    category: ['Blockchain'],
   },
   // Web Development
   {
+    title: 'React',
+    competency: 3,
+    category: ['Web Development'],
+  },
+  {
     title: 'Node.js',
-    competency: 5,
-    category: ['Web Development'],
-  },
-  {
-    title: 'FastAPI',
-    competency: 4,
-    category: ['Web Development'],
-  },
-  {
-    title: 'Next.js',
     competency: 3,
     category: ['Web Development'],
   },
-  // Databases
   {
-    title: 'PostgreSQL',
+    title: 'HTML5 & CSS3',
     competency: 4,
-    category: ['Databases'],
+    category: ['Web Development'],
   },
   {
-    title: 'Redis',
+    title: 'Tailwind CSS',
     competency: 3,
-    category: ['Databases'],
-  },
-  // Infrastructure
-  {
-    title: 'AWS',
-    competency: 4,
-    category: ['Infrastructure'],
+    category: ['Web Development'],
   },
   {
-    title: 'Docker',
-    competency: 4,
-    category: ['Infrastructure'],
-  },
-  {
-    title: 'Kubernetes',
+    title: 'MongoDB',
     competency: 3,
-    category: ['Infrastructure'],
+    category: ['Web Development'],
+  },
+  // Tools
+  {
+    title: 'Git & GitHub',
+    competency: 4,
+    category: ['Tools'],
   },
   {
-    title: 'Observability',
+    title: 'VS Code',
     competency: 4,
-    category: ['Infrastructure', 'ML Engineering'],
+    category: ['Tools'],
+  },
+  // AI (Learning)
+  {
+    title: 'Artificial Intelligence',
+    competency: 2,
+    category: ['AI (Learning)'],
   },
 ].map((skill) => ({ ...skill, category: skill.category.sort() }));
 

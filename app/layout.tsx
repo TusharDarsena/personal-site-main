@@ -27,7 +27,7 @@ const raleway = Raleway({
 });
 
 const siteDescription =
-  'Member of the Technical Staff at OpenAI, working on Promptfoo and agent security. Previously co-founded Promptfoo, Arthena, and Matroid, and led engineering at Smile ID.';
+  '2nd-year CS & Engineering student at IIIT Naya Raipur. Building in blockchain (Stellar Soroban, Rust), web development (MERN), and AI.';
 
 export const metadata: Metadata = {
   title: {
@@ -37,13 +37,14 @@ export const metadata: Metadata = {
   description: siteDescription,
   keywords: [
     AUTHOR_NAME,
-    'OpenAI',
-    'Promptfoo',
-    'agent security',
-    'LLM security',
-    'machine learning',
-    'startup founder',
-    'YC',
+    'IIIT Naya Raipur',
+    'blockchain developer',
+    'Stellar Soroban',
+    'Rust',
+    'web development',
+    'MERN stack',
+    'AI student',
+    'CS student India',
   ],
   authors: [{ name: AUTHOR_NAME }],
   creator: AUTHOR_NAME,

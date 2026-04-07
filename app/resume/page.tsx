@@ -16,7 +16,7 @@ import { createPageMetadata } from '@/lib/metadata';
 export const metadata: Metadata = createPageMetadata({
   title: 'Resume',
   description:
-    "Michael D'Angelo's Resume. OpenAI, Promptfoo, Smile ID, Arthena, Matroid, Stanford ICME, YC alum.",
+    "Tushar Darsena's Resume. CS & Engineering Student at IIIT Naya Raipur. Blockchain developer and web developer.",
   path: '/resume/',
 });
 
@@ -27,12 +27,11 @@ export default function ResumePage() {
         <header className="resume-header">
           <h1 className="resume-title">Resume</h1>
           <p className="resume-summary">
-            Engineering leader with 15+ years building products across AI,
-            security, and infrastructure. Currently Member of the Technical
-            Staff at OpenAI, where I work on Promptfoo and agent security.
-            Previously co-founded Promptfoo, built it into an AI security
-            platform, and sold it to OpenAI. Stanford MS, YC alum, previously VP
-            Engineering.
+            2nd-year CS &amp; Engineering student at IIIT Naya Raipur, building
+            in blockchain, web development, and AI. Developed a decentralized
+            land registry on the Stellar blockchain and a full-stack alumni
+            management portal. Eager to collaborate and tackle real-world
+            problems.
           </p>
         </header>
 
