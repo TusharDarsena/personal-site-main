@@ -26,7 +26,7 @@ const data: Project[] = [
     subtitle: 'College Networking and Recruitment Platform',
     link: 'https://github.com/TusharDarsena/alumni_management_02',
     // ⚠️ MISSING: Add a project image to public/images/projects/alumni-portal.jpg
-    image: '/images/projects/alumni-portal.jpg',
+    image: '/images/projects/alumni-portal.png',
     date: '2024-06-01',
     desc: 'Responsive alumni management system with LinkedIn search, Google Sheets integration, admin dashboard, and a job board for networking.',
     tech: ['MERN Stack', 'React', 'Tailwind CSS', 'Google Sheets API'],
